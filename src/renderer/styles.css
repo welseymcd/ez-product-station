@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --color-background: hsl(0 0% 97%);
+  --color-foreground: hsl(240 10% 8%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(240 10% 8%);
+  --color-primary: hsl(174 74% 24%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(240 6% 92%);
+  --color-secondary-foreground: hsl(240 10% 8%);
+  --color-muted: hsl(240 6% 94%);
+  --color-muted-foreground: hsl(240 4% 44%);
+  --color-accent: hsl(240 5% 92%);
+  --color-accent-foreground: hsl(240 10% 8%);
+  --color-accent-strong: hsl(206 88% 36%);
+  --color-destructive: hsl(2 72% 45%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  --color-border: hsl(240 6% 86%);
+  --color-input: hsl(240 6% 86%);
+  --color-ring: hsl(240 5% 56%);
+  --color-shell: hsl(240 6% 96%);
+  --color-shell-foreground: hsl(240 10% 8%);
+  --color-shell-muted: hsl(240 4% 44%);
+  --color-shell-border: hsl(240 6% 86%);
+  --color-sidebar: hsl(0 0% 98%);
+  --color-sidebar-foreground: hsl(240 10% 8%);
+  --color-sidebar-muted-foreground: hsl(240 4% 46%);
+  --color-sidebar-accent: hsl(240 6% 93%);
+  --color-sidebar-accent-foreground: hsl(240 10% 8%);
+  --color-sidebar-border: hsl(240 6% 88%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-background: hsl(0 0% 7%);
+    --color-foreground: hsl(0 0% 96%);
+    --color-card: hsl(0 0% 10%);
+    --color-card-foreground: hsl(0 0% 96%);
+    --color-primary: hsl(210 100% 64%);
+    --color-primary-foreground: hsl(0 0% 100%);
+    --color-secondary: hsl(0 0% 16%);
+    --color-secondary-foreground: hsl(0 0% 94%);
+    --color-muted: hsl(0 0% 13%);
+    --color-muted-foreground: hsl(0 0% 58%);
+    --color-accent: hsl(0 0% 16%);
+    --color-accent-foreground: hsl(0 0% 96%);
+    --color-accent-strong: hsl(210 100% 64%);
+    --color-destructive: hsl(2 72% 55%);
+    --color-destructive-foreground: hsl(0 0% 100%);
+    --color-border: hsl(0 0% 18%);
+    --color-input: hsl(0 0% 20%);
+    --color-ring: hsl(0 0% 46%);
+    --color-shell: hsl(0 0% 8%);
+    --color-shell-foreground: hsl(0 0% 96%);
+    --color-shell-muted: hsl(0 0% 62%);
+    --color-shell-border: hsl(0 0% 18%);
+    --color-sidebar: hsl(0 0% 10%);
+    --color-sidebar-foreground: hsl(0 0% 94%);
+    --color-sidebar-muted-foreground: hsl(0 0% 62%);
+    --color-sidebar-accent: hsl(0 0% 14%);
+    --color-sidebar-accent-foreground: hsl(0 0% 96%);
+    --color-sidebar-border: hsl(0 0% 18%);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 900px;
+  background: var(--color-background);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-drag-region {
+  -webkit-app-region: drag;
+}
+
+.app-no-drag {
+  -webkit-app-region: no-drag;
+}
